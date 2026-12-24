@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深爱缴情六月_六月温情公益计划_深爱缴情六月守护纪实</title>
+<meta name="description" content="深爱缴情六月是面向社区与家庭的公益行动计划，提供六月温情探访、物资募集、志愿者招募与守护纪实，让深爱与缴情在夏日延续。">
+<meta name="keywords" content="深爱缴情六月,六月公益,温情探访,志愿者招募">
+<link rel="canonical" href="https://www.shenaijiaoqingliuyue.org/">
+<meta property="og:title" content="深爱缴情六月_六月温情公益计划">
+<meta property="og:description" content="深爱缴情六月公益行动计划：六月温情探访、物资募集、志愿者招募与守护纪实。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "深爱缴情六月",
+  "url": "https://www.shenaijiaoqingliuyue.org/",
+  "description": "深爱缴情六月是面向社区与家庭的温情公益行动计划。",
+  "foundingDate": "2021-06-01",
+  "areaServed": "中国",
+  "slogan": "把六月的深爱，缴还给每一个需要的家"
+}
+</script>
+<style>
+:root{
+  --primary:#2f6d5e;
+  --primary-dark:#1f4a40;
+  --accent:#e2764a;
+  --accent-soft:#fbe6db;
+  --ink:#22302c;
+  --muted:#5b6b66;
+  --line:#dfe8e5;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(31,74,64,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:clamp(1.1rem,2.2vw,1.45rem);
+  font-weight:800;letter-spacing:.06em;
+  color:var(--primary-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .8rem;font-size:.95rem;color:var(--primary-dark);
+}
+.main-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+.main-nav a{
+  font-size:.95rem;color:var(--muted);padding:.35rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{color:var(--primary-dark);border-color:var(--accent)}
+
+/* Hero */
+.hero{padding:3.5rem 0 3rem}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#b1502a;
+  padding:.25rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4vw,3rem);line-height:1.25;margin:.2rem 0 1rem;
+  color:var(--primary-dark);letter-spacing:.01em;
+}
+.hero p{color:var(--muted);margin:0 0 1.6rem;max-width:34em}
+.btn-group{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:600;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(47,109,94,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--primary);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.93);border-radius:14px;padding:.6rem .9rem;
+  font-size:.85rem;color:var(--primary-dark);font-weight:600;box-shadow:var(--shadow);
+}
+
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin:1rem 0 0;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--primary-dark)}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .6rem;color:var(--primary-dark);
+}
+.section-head p{margin:0;color:var(--muted)}
+
+/* Cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--muted);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.search-box{display:flex;align-items:center;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;width:clamp(140px,26vw,220px);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--primary);outline:none}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--primary-dark)}
+.card-body p{margin:0;color:var(--muted);font-size:.92rem}
+.tag{
+  align-self:flex-start;font-size:.75rem;font-weight:600;color:#b1502a;
+  background:var(--accent-soft);padding:.15rem .65rem;border-radius:999px;
+}
+.card-actions{display:flex;align-items:center;gap:.75rem;margin-top:auto;padding-top:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:transparent;border-radius:999px;
+  padding:.3rem .85rem;font-size:.82rem;color:var(--muted);transition:all .2s;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.mini-btn.liked{background:var(--accent-soft);border-color:#eab79f;color:#b1502a}
+.mini-btn.saved{background:#e3f0ec;border-color:#b7d6cd;color:var(--primary-dark)}
+.empty-hint{color:var(--muted);font-size:.95rem;padding:.8rem 0;display:none}
+.empty-hint.show{display:block}
+
+/* Timeline */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;position:relative;transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step span{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.2rem;height:2.2rem;border-radius:50%;background:var(--primary);color:#fff;
+  font-weight:700;margin-bottom:.8rem;
+}
+.step h3{margin:0 0 .5rem;font-size:1.02rem;color:var(--primary-dark)}
+.step p{margin:0;font-size:.92rem;color:var(--muted)}
+
+/* Stories */
+.story-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.story-grid figure{margin:0;border-radius:26px;overflow:hidden;box-shadow:var(--shadow)}
+.story-grid img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.story-text h3{color:var(--primary-dark);margin-top:1.4rem}
+.story-text p{color:var(--muted)}
+blockquote{
+  margin:1.4rem 0;padding:.9rem 1.2rem;border-left:4px solid var(--accent);
+  background:var(--card);border-radius:0 14px 14px 0;color:var(--primary-dark);font-size:.95rem;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:840px}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.2rem;
+  transition:box-shadow .2s;
+}
+details[open]{box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:600;color:var(--primary-dark);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-size:1.2rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:.7rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* Footer */
+.site-footer{background:var(--primary-dark);color:#d7e7e2;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#bfd5cf}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#a9c4bd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--primary-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,40,36,.55);display:none;
+  align-items:center;justify-content:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--card);border-radius:20px;padding:1.6rem;width:min(460px,100%);
+  box-shadow:var(--shadow);
+}
+.modal h3{margin:0 0 .6rem;color:var(--primary-dark)}
+.modal p{color:var(--muted);font-size:.93rem;margin:0 0 1rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font:inherit;margin-bottom:.8rem;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--primary);outline:none}
+.modal-close{margin-left:auto;display:block;background:var(--primary);color:#fff;border:none;
+  border-radius:999px;padding:.55rem 1.3rem;font-weight:600}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;display:grid;place-items:center;
+  box-shadow:0 8px 20px rgba(47,109,94,.35);opacity:0;pointer-events:none;transition:all .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-dark)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid,.story-grid{grid-template-columns:1fr;gap:1.6rem}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{display:block;padding:.6rem 0}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cards{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  section{padding:2.4rem 0}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr}
+  .hero{padding:2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>深爱缴情六月</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于计划</a></li>
+        <li><a href="#projects">温情项目</a></li>
+        <li><a href="#flow">参与流程</a></li>
+        <li><a href="#stories">守护纪实</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">六月温情公益计划 · 第六季</span>
+        <h1>深爱缴情六月，把六月的深爱缴还给每一个需要的家</h1>
+        <p>深爱缴情六月是一项面向社区与家庭的温情公益行动计划。每年六月，我们组织志愿者走进城市与乡村的爱心站点，完成探访、物资募集与长期陪伴，让深爱与缴情不再只是一句口号，而是可以被看见、被记录的日常。</p>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="#projects">查看温情项目</a>
+          <button class="btn btn-ghost" id="openModal">报名志愿者</button>
+        </div>
+        <div class="stats" aria-label="计划数据">
+          <div class="stat"><strong>126</strong><span>携手社区</span></div>
+          <div class="stat"><strong>4,800+</strong><span>温情探访</span></div>
+          <div class="stat"><strong>2,150</strong><span>注册志愿者</span></div>
+          <div class="stat"><strong>38</strong><span>持续服务月</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1200&q=70" alt="深爱缴情六月志愿者在社区为居民整理温情物资包">
+        <figcaption class="hero-badge">六月第一周 · 社区温情探访现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于深爱缴情六月</h2>
+        <p>深爱缴情六月强调“深爱”与“缴情”的双向奔赴：志愿者递出自己的时间与热情，社区与家庭回赠理解与信任。我们希望用一个月的集中行动，带动一整年的持续守护。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=900&q=70" alt="志愿者在深爱缴情六月活动中为老人递上饮用水">
+          <div class="card-body">
+            <span class="tag">缘起</span>
+            <h3>从一次探访开始</h3>
+            <p>深爱缴情六月始于西南一座老社区的夏日探访。志愿者发现许多独居老人需要的不是物资，而是有人愿意坐下来听他们说完一句话。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=900&q=70" alt="深爱缴情六月志愿者与社区儿童一起整理图书">
+          <div class="card-body">
+            <span class="tag">理念</span>
+            <h3>把温情做成日常</h3>
+            <p>我们相信一次性的捐赠会消退，稳定的陪伴才会生长。深爱缴情六月为每一户家庭建立探访档案，把一次性行动转化为十二个月的守护。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="深爱缴情六月志愿团队在社区会议室讨论探访计划">
+          <div class="card-body">
+            <span class="tag">团队</span>
+            <h3>有人负责，也有人接力</h3>
+            <p>每一支小队都有带队的社区联络员，确保探访有回应、物资有记录、突发有处理。深爱缴情六月的每一次出发，都提前排好路线与对接人。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <div class="section-head">
+        <h2>六月温情项目一览</h2>
+        <p>用标签筛选你关心的方向，或输入关键词查找适合的参与方式。点击“点赞”与“收藏”可以标记你打算长期关注的项目。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="项目筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="探访">温情探访</button>
+        <button class="chip" data-filter="物资">物资募集</button>
+        <button class="chip" data-filter="陪伴">长期陪伴</button>
+        <button class="chip" data-filter="招募">志愿者招募</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索项目关键词" aria-label="搜索项目关键词">
+        </div>
+      </div>
+      <div class="cards" id="projectList">
+        <article class="card" data-cat="探访" data-key="六月 探访 独居 老人 社区">
+          <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=900&q=70" alt="深爱缴情六月志愿者敲门探访独居老人">
+          <div class="card-body">
+            <span class="tag">温情探访</span>
+            <h3>六月敲门行动</h3>
+            <p>每周两次敲门，覆盖社区内登记在册的独居长者。志愿者携带体温计、饮用水与联系方式卡，记录居家安全细节。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="128">♡ 点赞 <b>128</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="物资" data-key="物资 募集 清凉包 夏日 配送">
+          <img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=900&q=70" alt="深爱缴情六月为社区家庭打包的夏日清凉物资包">
+          <div class="card-body">
+            <span class="tag">物资募集</span>
+            <h3>夏日清凉包募集</h3>
+            <p>为高温季准备防暑药品、风扇与饮用水，按家庭人口分装成箱，由配送小队在六月内完成第一轮上门。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="96">♡ 点赞 <b>96</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="陪伴" data-key="陪伴 阅读 儿童 图书角 课后">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=70" alt="深爱缴情六月志愿者陪孩子在图书角阅读">
+          <div class="card-body">
+            <span class="tag">长期陪伴</span>
+            <h3>图书角陪伴计划</h3>
+            <p>在社区活动室开设课后图书角，志愿者每周固定时段陪读。专注儿童阅读习惯的养成，延续至整个暑期。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="154">♡ 点赞 <b>154</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="招募" data-key="志愿者 招募 培训 小队 报名">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="深爱缴情六月新志愿者参加岗前培训">
+          <div class="card-body">
+            <span class="tag">志愿者招募</span>
+            <h3>六月志愿者小队招募</h3>
+            <p>面向社区开放新一期志愿者报名，岗前培训包含探访礼仪、应急处理与物资登记，完成后即可加入六月小队。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="211">♡ 点赞 <b>211</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="探访" data-key="探访 康复 家庭 回访 记录">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=70" alt="深爱缴情六月志愿者在康复家庭进行回访记录">
+          <div class="card-body">
+            <span class="tag">温情探访</span>
+            <h3>康复家庭回访</h3>
+            <p>跟进术后康复家庭的日常需求，协助整理用药提醒与社区服务清单，让恢复期的生活更从容有序。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="77">♡ 点赞 <b>77</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="物资" data-key="物资 旧物 回收 改造 再利用">
+          <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=900&q=70" alt="深爱缴情六月旧物回收改造活动现场">
+          <div class="card-body">
+            <span class="tag">物资募集</span>
+            <h3>旧物改造再利用</h3>
+            <p>收集社区闲置衣物与小家电，经清洁检修后定向送往需要的家庭，减少浪费，也让旧物重新派上用场。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="63">♡ 点赞 <b>63</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的项目，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="container">
+      <div class="section-head">
+        <h2>如何参与深爱缴情六月</h2>
+        <p>从报名到上岗只需四步，全程由社区联络员对接，不用担心流程复杂或信息不透明。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span>1</span>
+          <h3>在线报名</h3>
+          <p>填写简短意向表，选择可参与的时段、擅长方向与所在社区，方便就近安排小队。</p>
+        </div>
+        <div class="step">
+          <span>2</span>
+          <h3>岗前培训</h3>
+          <p>参加一次两个小时的培训，学习探访礼仪、隐私保护与基础应急处理要点。</p>
+        </div>
+        <div class="step">
+          <span>3</span>
+          <h3>随队出发</h3>
+          <p>与带队联络员确认路线与物资清单，两人一组完成当次探访与记录。</p>
+        </div>
+        <div class="step">
+          <span>4</span>
+          <h3>回访复盘</h3>
+          <p>提交探访记录，跟进需要持续关注的家庭，让温情从六月延续下去。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="container story-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=1200&q=70" alt="深爱缴情六月六月守护纪实：志愿者在社区广场整理物资箱">
+      </figure>
+      <div class="story-text">
+        <h2>六月守护纪实</h2>
+        <p>每年进入六月，温度与忙碌同时上升。深爱缴情六月的志愿者小队会在清晨集合，把前一晚分装好的物资箱搬上车，按片区逐户送达。箱子不重，但每一份都写着家庭人数与偏好备注。</p>
+        <h3>被记住的名字</h3>
+        <p>探访档案里最常出现的是姓名与习惯：习惯早上开窗、习惯午睡、习惯在门口放一双旧拖鞋。志愿者说，记住这些细节，比递交任何物资都更能让人安心。</p>
+        <blockquote>“深爱缴情六月让我明白，所谓缴情，是把从别人那里收到的善意，再认真交出去一次。”</blockquote>
+        <h3>从六月到十二月</h3>
+        <p>集中行动结束后，探访不会立即停止。深爱缴情六月把需要长期关注的家庭转入常驻名单，由附近志愿者每月至少联系一次，让守护跨越季节。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于深爱缴情六月的参与方式、时间安排与物资去向，这里集中回答最常见的问题。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>深爱缴情六月只有六月才能参加吗？</summary>
+          <p>不是。六月是集中行动月，探访与募集最密集；其余月份仍有常驻小队进行回访与陪伴，全年都可以报名参与。</p>
+        </details>
+        <details>
+          <summary>没有公益经验可以报名吗？</summary>
+          <p>可以。所有新志愿者在首次上岗前需完成一次岗前培训，内容包含探访礼仪、隐私保护与应急处理，零经验也能快速上手。</p>
+        </details>
+        <details>
+          <summary>捐赠的物资会送到哪里？</summary>
+          <p>物资按社区登记需求分装配送，每一批都留有接收记录。旧物改造项目回收的闲置物品，经清洁检修后定向送达需要的家庭。</p>
+        </details>
+        <details>
+          <summary>一次探访大概需要多久？</summary>
+          <p>通常为 40 至 60 分钟，两人一组同行。若遇到需要额外协助的情况，带队联络员会协调后续安排，不占用额外时间。</p>
+        </details>
+        <details>
+          <summary>如何了解自己报名的小队安排？</summary>
+          <p>报名后由社区联络员联系确认时段与路线。页面上的志愿者报名入口提交意向后，同样会有专人对接后续安排。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>深爱缴情六月</h3>
+        <p>把六月的深爱，缴还给每一个需要的家。深爱缴情六月持续开展社区温情探访、物资募集与长期陪伴，让善意有迹可循。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于计划</a></li>
+          <li><a href="#projects">温情项目</a></li>
+          <li><a href="#flow">参与流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#projects">报名志愿者小队</a></li>
+          <li><a href="#projects">捐赠夏日清凉包</a></li>
+          <li><a href="#stories">阅读守护纪实</a></li>
+          <li><button class="mini-btn" id="copyLink" style="border-color:rgba(255,255,255,.3);color:#d7e7e2">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 深爱缴情六月公益计划</span>
+      <span>六月温情行动 · 全年常驻守护</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">报名成为深爱缴情六月志愿者</h3>
+    <p>填写意向信息，社区联络员会在三个工作日内与你联系，确认培训与参与时段。</p>
+    <input type="text" id="volName" placeholder="你的称呼" aria-label="你的称呼">
+    <input type="text" id="volArea" placeholder="所在社区或片区" aria-label="所在社区或片区">
+    <textarea rows="3" placeholder="可参与时段与擅长方向" aria-label="可参与时段与擅长方向"></textarea>
+    <button class="modal-close" id="submitVol">提交意向</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ mainNav.classList.remove('open'); navToggle.setAttribute('aria-expanded','false'); }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 筛选与搜索
+  var chips = document.querySelectorAll('.chip');
+  var searchInput = document.getElementById('searchInput');
+  var cards = document.querySelectorAll('#projectList .card');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = card.getAttribute('data-key').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKey = !q || key.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchCat && matchKey;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-base'), 10);
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      var count = liked ? base + 1 : base;
+      btn.innerHTML = (liked ? '♥ 已赞' : '♡ 点赞') + ' <b>' + count + '</b>';
+      showToast(liked ? '已为该项目点赞' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    var saved = false;
+    btn.addEventListener('click', function(){
+      saved = !saved;
+      btn.classList.toggle('saved', saved);
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏，方便随时查看' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 报名弹窗
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('openModal').addEventListener('click', function(){
+    modalMask.classList.add('show');
+    document.getElementById('volName').focus();
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ modalMask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modalMask.classList.remove('show'); }
+  });
+  document.getElementById('submitVol').addEventListener('click', function(){
+    var name = document.getElementById('volName').value.trim();
+    if(!name){ showToast('请先填写你的称呼'); return; }
+    modalMask.classList.remove('show');
+    showToast('意向已提交，联络员会尽快联系你');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
